@@ -28,11 +28,8 @@ A working port of the original **Oukitel WP500** stock camera application—incl
 | Component | Details |
 | :--- | :--- |
 | **Device** | Oukitel WP500 (`Dimensity 8300`) |
-| **Package Type** | `[e.g. Magisk / KernelSU / APatch Module (.zip) or APK]` |
-| **Tested GSI ROM** | `[e.g. TrebleDroid AOSP / LineageOS 23 / Android 16 GSI]` |
-| **Stock Firmware Base** | `[e.g. Stock Android 16 – Build Number if known]` |
-| **Root Required** | `[Yes (Magisk / KernelSU / APatch) / No]` |
-| **SELinux Status** | `[e.g. Works on Enforcing / Requires Permissive]` |
+| **Package Type** | `KernelSU/Magsik Module` |
+| **Tested GSI ROM** | `LineageOS 23 GSI` |
 
 ---
 
