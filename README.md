@@ -43,11 +43,10 @@ Download the latest release package directly from the Releases tab:
 
 ## Installation
 
-1. Download the latest `[.zip / .apk]` file from the [**Releases**](../../releases/latest) page.
-2. `[If Magisk/KernelSU/APatch module:]` Open **Magisk / KernelSU / APatch** → **Modules** → **Install from storage** and select the downloaded `.zip`.
-3. `[Optional: If any Treble / Phh Settings are needed, e.g. MediaTek / Camera2 fixes, list them here or delete this step.]`
-4. Reboot your device.
-5. Open the Camera app and grant all required permissions (Camera, Microphone, Storage/Photos).
+1. Download the latest `[.zip]` file from the [**Releases**](../../releases/latest) page.
+2. Open **Magisk / KernelSU / APatch** → **Modules** → **Install from storage** and select the downloaded `.zip`.
+3. Reboot your device.
+4. Open the Camera app and grant all required permissions (Camera, Microphone, Storage/Photos).
 
 ---
 
