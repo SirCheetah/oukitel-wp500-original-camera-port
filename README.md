@@ -17,9 +17,9 @@ A working port of the original **Oukitel WP500** stock camera application—incl
 - [x] **108 MP Main Camera** (Photo & Video)
 - [x] **8 MP IR Night Vision Camera** (including IR LEDs)
 - [x] **32 MP Front Camera**
-- [x] **2 MP Macro / Auxiliary Sensors** *(verify/adjust)*
-- [x] **Photo & Video Saving / Gallery Preview**
-- [ ] **Known Issues:** `[Write "None" or list any bugs, e.g. Slow Motion / AI Mode / Portrait crash]`
+- [x] **2 MP Macro / Auxiliary Sensors**
+- [x] **Photo & Video Saving**
+- [ ] **Known Issues:** Gallery Preview
 
 ---
 
@@ -73,5 +73,5 @@ If your device gets stuck in a bootloop after flashing the module:
 ## Credits & Disclaimer
 
 * **Oukitel** for the original stock camera APK and vendor libraries.
-* Ported, patched, and packaged by **[Dein Name / Handle]**.
+* Ported, patched, and packaged by **[Alex]**.
 * This project is not affiliated with Oukitel. Proprietary binaries belong to their respective owners.
